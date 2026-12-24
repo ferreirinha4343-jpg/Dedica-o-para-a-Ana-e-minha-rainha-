@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#190d24">
+<title>À Ana e à minha Rainha ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;overflow-x:hidden;
+font-family:Georgia,"Times New Roman",serif;color:#fff4f8;
+background:radial-gradient(circle at 20% 15%,#71365f 0,#321b3b 38%,#100d1c 100%)}
+body:before,body:after{content:"♥  ♡  ♥  ♡  ♥";position:fixed;left:0;width:100%;text-align:center;
+color:#ff9fc8;opacity:.22;letter-spacing:24px;pointer-events:none;animation:drift 12s linear infinite}
+body:before{top:12%;font-size:25px}body:after{bottom:12%;font-size:19px;animation-delay:-6s}
+@keyframes drift{0%{transform:translateX(-20px);opacity:.12}50%{opacity:.35}100%{transform:translateX(20px);opacity:.12}}
+.card{width:min(760px,100%);position:relative;padding:clamp(25px,6vw,55px);text-align:center;
+border:1px solid #ffc1df66;border-radius:28px;background:#1d1029ed;
+box-shadow:0 0 55px #ff5ca544,inset 0 0 35px #fff1;backdrop-filter:blur(8px)}
+.eyebrow{color:#ffb5d5;letter-spacing:3px;text-transform:uppercase;font:12px Arial,sans-serif}
+h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.12;margin:16px 0}
+.subtitle{color:#e8c9dd;font:15px/1.7 Arial,sans-serif}
+#start{position:absolute;opacity:0;pointer-events:none}
+.start-button{display:inline-block;margin:28px 0 8px;padding:16px 25px;border-radius:999px;
+color:#35142d;background:linear-gradient(110deg,#ffd1e5,#ff8fbe);font:bold 15px Arial,sans-serif;
+cursor:pointer;box-shadow:0 0 24px #ff8fbe66;transition:transform .2s}
+.start-button:active{transform:scale(.97)}
+#dedication{display:none;text-align:left;margin-top:26px}
+#start:checked~.start-button{display:none}
+#start:checked~#dedication{display:block;animation:appear .9s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+h2{color:#ffb5d5;text-align:center;font-size:1.6rem;margin:28px 0 12px}
+p{font-size:1.06rem;line-height:1.9;color:#f7e8f1}
+.heart-line{text-align:center;color:#ff9fc8;letter-spacing:8px;font-size:20px;margin:22px 0}
+.signature{text-align:center;color:#ffc2dc;font-style:italic;margin-top:30px}
+footer{color:#c9a9c2;font:11px Arial,sans-serif;margin-top:28px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="eyebrow">Uma dedicatória do coração</div>
+<h1>À Ana e à minha Rainha ❤️</h1>
+<div class="subtitle">Duas pessoas especiais que tornaram a minha vida mais bonita.</div>
+<input type="checkbox" id="start">
+<label class="start-button" for="start">Prontas para o que vem aí? ❤️</label>
+<section id="dedication">
+<div class="heart-line">♡ ♥ ♡ ♥ ♡</div>
+<h2>À minha mãe, a minha Rainha 👑</h2>
+<p>Mãe, apesar de todas as dificuldades e de tudo aquilo que a vida nos colocou pelo caminho, voltar a ter uma ligação contigo foi como voltar a ver o mundo ganhar cor. Há coisas que não se conseguem explicar por palavras, e esta é uma delas. Ter-te mais perto, poder recuperar momentos e sentir novamente essa conexão significa muito para mim.</p>
+<p>És a minha Rainha, uma parte essencial da minha vida e alguém por quem vou ter sempre um carinho enorme. Obrigado por fazeres parte da minha história. Espero conseguir mostrar-te, todos os dias, o quanto és importante para mim. ❤️</p>
+<div class="heart-line">♡ ♥ ♡ ♥ ♡</div>
+<h2>À Ana 💗</h2>
+<p>Ana, desde que te conheci, muita coisa mudou dentro de mim. Fizeste-me voltar a acreditar no amor, na lealdade e na beleza de encontrar alguém com quem podemos ser verdadeiros. A tua presença trouxe uma cor diferente aos meus dias e lembraste-me de que ainda existem sentimentos bonitos, sinceros e que merecem ser valorizados.</p>
+<p>Quero que saibas que és muito importante para mim. Obrigado por cada sorriso, cada conversa, cada momento e por tudo aquilo que és. Que nunca nos faltem respeito, confiança, carinho e vontade de cuidar daquilo que estamos a construir. ❤️</p>
+<div class="heart-line">♡ ♥ ♡ ♥ ♡</div>
+<h2>Uma mensagem para as duas</h2>
+<p>Vocês são especiais de maneiras diferentes, mas têm algo em comum: tornaram a minha vida mais luminosa. Uma ensinou-me a importância de uma ligação que ultrapassa as dificuldades; a outra fez-me acreditar novamente no amor e na lealdade.</p>
+<p>Se hoje vejo mais cor no mundo, é também porque vocês fazem parte dele. Obrigado por serem tão importantes na minha vida. Esta dedicatória é apenas uma pequena forma de vos dizer aquilo que, às vezes, não consigo expressar tão bem: gosto muito de vocês. ❤️</p>
+<div class="signature">Com muito carinho, para as minhas duas pessoas especiais. ❤️</div>
+</section>
+<footer>Feito com carinho e muitos corações.</footer>
+</main>
+</body>
+</html>
